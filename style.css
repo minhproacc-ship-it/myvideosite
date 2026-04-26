@@ -1,0 +1,11 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; background: #0f0f0f; color: #fff; }
+header { padding: 20px; text-align: center; background: #1a1a1a; border-bottom: 1px solid #333; }
+main { max-width: 1000px; margin: 30px auto; padding: 0 15px; }
+.video-container { background: #000; border-radius: 8px; overflow: hidden; margin-bottom: 20px; }
+.playlist ul { list-style: none; background: #1a1a1a; border-radius: 8px; padding: 10px; }
+.playlist li {
+  padding: 12px; margin: 5px 0; cursor: pointer; border-radius: 6px; transition: 0.2s;
+}
+.playlist li:hover { background: #333; }
+.playlist li.active { background: #e50914; color: #fff; }
